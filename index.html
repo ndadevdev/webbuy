@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Plate — Bold Food</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader-bar" id="loaderBar"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="#hero">Black Plate</a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#featured" class="nav-link active">Menu</a>
+            <a href="#story" class="nav-link">Story</a>
+        </nav>
+        <button class="btn btn-primary btn-sm header-cta" type="button">Reserve a Table</button>
+    </div>
+</header>
+
+<!-- ===== MAIN ===== -->
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-body">
+            <div class="hero-text">
+                <span class="hero-overline overline anim-hero" id="slideOverline" style="opacity:0">Bold Flavors</span>
+                <h1 class="hero-title anim-hero" id="slideTitle" style="opacity:0">Fire &amp; Smoke</h1>
+                <p class="hero-lede anim-hero" id="slideLede" style="opacity:0">We do not do subtle. Every plate is a statement — wood-fired, spice-rubbed, and finished with something that bites back. This is cooking that refuses to be ignored.</p>
+                <div class="hero-meta anim-hero" id="heroMeta" style="opacity:0">
+                    <span class="hero-label caption">Open Daily 5PM — 11PM</span>
+                    <span class="hero-label caption">212-555-0199</span>
+                </div>
+                <div class="hero-dots anim-hero" id="heroDots" style="opacity:0">
+                    <button class="dot active" data-slide="0"></button>
+                    <button class="dot" data-slide="1"></button>
+                    <button class="dot" data-slide="2"></button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image anim-hero" id="heroImage">
+            <div class="hero-slider" id="heroSlider">
+                <div class="hero-slide active">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&h=500&fit=crop&auto=format" alt="Grilled steak" loading="lazy">
+                </div>
+                <div class="hero-slide">
+                    <img src="https://allstarliveaboards.com/wp-content/uploads/blog-1.jpeg" alt="Gourmet dish" loading="lazy">
+                </div>
+                <div class="hero-slide">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&h=500&fit=crop&auto=format" alt="Plated meal" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED DISHES -->
+    <section class="featured" id="featured">
+        <div class="section-header">
+            <h2 class="section-headline">Signature Dishes</h2>
+            <span class="section-overline overline">Chef's Selection</span>
+        </div>
+        <div class="featured-grid">
+            <article class="card card-elevated">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&h=260&fit=crop&auto=format" alt="Charred Ribeye steak" loading="lazy">
+                </div>
+                <div class="card-body">
+                <span class="card-chip status-chip status-featured">Spiciest</span>
+                <h3 class="card-title subhead">Charred Ribeye</h3>
+                <p class="card-excerpt body-small">48-hour dry-aged, finished over oak with smoked butter and black garlic jus.</p>
+                <div class="card-footer">
+                    <span class="card-price headline">$44</span>
+                    <span class="card-action caption">Add to Order</span>
+                </div>
+                </div>
+            </article>
+            <article class="card card-elevated" data-stagger-child data-scroll-trigger>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&h=260&fit=crop&auto=format" alt="Sambal Glazed Salmon" loading="lazy">
+                </div>
+                <div class="card-body">
+                <span class="card-chip status-chip status-featured">Chef's Pick</span>
+                <h3 class="card-title subhead">Sambal Glazed Salmon</h3>
+                <p class="card-excerpt body-small">Wild-caught, fermented sambal glaze, pickled daikon, crispy shallots.</p>
+                <div class="card-footer">
+                    <span class="card-price headline">$36</span>
+                    <span class="card-action caption">Add to Order</span>
+                </div>
+                </div>
+            </article>
+            <article class="card card-elevated" data-stagger-child data-scroll-trigger>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=260&fit=crop&auto=format" alt="Miso Mushroom Steak" loading="lazy">
+                </div>
+                <div class="card-body">
+                <span class="card-chip status-chip status-featured">New</span>
+                <h3 class="card-title subhead">Miso Mushroom Steak</h3>
+                <p class="card-excerpt body-small">King oyster mushrooms, white miso glaze, sesame gremolata, herb oil.</p>
+                <div class="card-footer">
+                    <span class="card-price headline">$28</span>
+                    <span class="card-action caption">Add to Order</span>
+                </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section">
+        <div class="menu-header">
+            <h2 class="section-headline">Full Menu</h2>
+            <div class="chip-group" role="group" aria-label="Filter menu">
+                <button class="chip chip-selected" data-filter="all" type="button">All</button>
+                <button class="chip" data-filter="starter" type="button">Starters</button>
+                <button class="chip" data-filter="main" type="button">Mains</button>
+                <button class="chip" data-filter="side" type="button">Sides</button>
+                <button class="chip" data-filter="dessert" type="button">Desserts</button>
+            </div>
+        </div>
+        <div class="menu-list">
+            <article class="list-item" data-category="starter">
+                <div class="list-item-body">
+                    <span class="list-overline overline">Starter</span>
+                    <h3 class="list-item-title">Burnt End Tacos</h3>
+                    <p class="list-item-excerpt body-small">Brisket burnt ends, pickled onion, chipotle crema, corn tortilla.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$18</span>
+                </div>
+            </article>
+            <article class="list-item" data-category="starter">
+                <div class="list-item-body">
+                    <span class="list-overline overline">Starter</span>
+                    <h3 class="list-item-title">Crispy Calamari</h3>
+                    <p class="list-item-excerpt body-small">Squid ink batter, spicy aioli, lemon, shaved parmesan.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$16</span>
+                </div>
+            </article>
+            <article class="list-item" data-category="main" data-stagger-child data-scroll-trigger>
+                <div class="list-item-body">
+                    <span class="list-overline overline">Main</span>
+                    <h3 class="list-item-title">Smoked Pork Chop</h3>
+                    <p class="list-item-excerpt body-small">12oz bone-in, applewood smoked, bourbon glaze, grilled peach salsa.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$38</span>
+                </div>
+            </article>
+            <article class="list-item" data-category="main">
+                <div class="list-item-body">
+                    <span class="list-overline overline">Main</span>
+                    <h3 class="list-item-title">Blackened Chicken</h3>
+                    <p class="list-item-excerpt body-small">Free-range half chicken, Cajun rub, collard greens, cornbread crumble.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$32</span>
+                </div>
+            </article>
+            <article class="list-item" data-category="side">
+                <div class="list-item-body">
+                    <span class="list-overline overline">Side</span>
+                    <h3 class="list-item-title">Charred Broccoli</h3>
+                    <p class="list-item-excerpt body-small">Wood-fired, fish sauce caramel, toasted almonds, lime.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$10</span>
+                </div>
+            </article>
+            <article class="list-item" data-category="side">
+                <div class="list-item-body">
+                    <span class="list-overline overline">Side</span>
+                    <h3 class="list-item-title">Truffle Fries</h3>
+                    <p class="list-item-excerpt body-small">Double-fried, truffle oil, pecorino, parsley, garlic aioli.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$12</span>
+                </div>
+            </article>
+            <article class="list-item" data-category="dessert">
+                <div class="list-item-body">
+                    <span class="list-overline overline">Dessert</span>
+                    <h3 class="list-item-title">Smoked Chocolate Pot</h3>
+                    <p class="list-item-excerpt body-small">Dark chocolate mousse, hickory smoke, sea salt, olive oil.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$14</span>
+                </div>
+            </article>
+            <article class="list-item" data-category="dessert">
+                <div class="list-item-body">
+                    <span class="list-overline overline">Dessert</span>
+                    <h3 class="list-item-title">Burnt Honey Panna Cotta</h3>
+                    <p class="list-item-excerpt body-small">Brown butter crumble, burnt honey, black sesame, figs.</p>
+                </div>
+                <div class="list-item-action">
+                    <span class="list-item-price subhead">$13</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- PULL QUOTE -->
+    <aside class="pull-quote">
+        <blockquote class="pull-quote-text">
+            "The flavors hit like a crescendo — each bite louder than the last. This is not dinner. It is a statement."
+        </blockquote>
+        <cite class="pull-quote-attribution">— New York Food Review</cite>
+    </aside>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+        <div class="story-body">
+            <span class="story-overline overline">Our Story</span>
+            <h2 class="section-headline">Born in a Back-Alley Kitchen</h2>
+            <p class="story-text body-large">Black Plate started as a four-burner operation in a Brooklyn basement. No permits. No plan. Just a chef who refused to compromise and customers who refused to leave. Today, we have three locations and the same rule: bold flavors, zero apologies.</p>
+            <button class="btn btn-primary" type="button">Read the Full Story</button>
+        </div>
+        <div class="story-accent"></div>
+    </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a class="logo" href="#">Black Plate</a>
+            <p class="footer-tagline body-small">Bold flavors. Zero apologies.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#" class="footer-link caption">Menu</a>
+            <a href="#" class="footer-link caption">Story</a>
+            <a href="#" class="footer-link caption">Locations</a>
+            <a href="#" class="footer-link caption">Careers</a>
+            <a href="#" class="footer-link caption">Contact</a>
+        </nav>
+        <p class="footer-copy caption">&copy; 2026 Black Plate. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
